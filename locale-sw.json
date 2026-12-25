@@ -94,7 +94,18 @@
     "tipAmount": "Kiasi cha bakshishi",
     "totalAmount": "Jumla ya kiasi",
     "perPerson": "Kwa kila mtu",
-    "compressNote": "Ukandamizaji hauwezi kupunguza ukubwa wa faili kila wakati. Sehemu zilizo wazi huwa nyeupe katika faili ya JPG."
+    "compressNote": "Ukandamizaji hauwezi kupunguza ukubwa wa faili kila wakati. Sehemu zilizo wazi huwa nyeupe katika faili ya JPG.",
+    "proPreviewLink": "Muhtasari wa Pro",
+    "proPreviewEyebrow": "INAKUJA HIVI KARIBUNI · MUHTASARI",
+    "proPreviewTitle": "BOXA Toolbox Pro · Toleo lisilohitaji intaneti",
+    "proPreviewDesc": "Toleo la hiari linaloweza kupakuliwa na kutumiwa kwenye vifaa tofauti, ambalo bado linatengenezwa. Zana 11 za mtandaoni zitaendelea kuwa bila malipo.",
+    "proPreviewBatch": "Kubadili ukubwa na kukandamiza picha kwa kundi, pamoja na kubadili umbizo kuwa JPG, PNG au WebP",
+    "proPreviewZip": "Pakua kila tokeo kivyake au faili ya ZIP iliyo na ripoti ya CSV",
+    "proPreviewOffline": "Fungua kifurushi ulichopakua moja kwa moja kwenye kivinjari cha kompyuta, hata bila intaneti",
+    "proPreviewPrice": "Bei inayopangwa: dola 15 za Marekani, malipo ya mara moja. Bado haipatikani.",
+    "proPreviewSponsor": "Udhamini wa hiari wa baadaye: dola 3, 10 au 25 za Marekani kwa mwezi. Usaidizi utakuwa wa hiari; ufikiaji wa zana zilizopo bila malipo hautautegemea.",
+    "proPreviewWait": "Hakuna malipo yanayokubaliwa kwa sasa. Ukurasa huu ni kwa taarifa tu; hakuna huduma ya ununuzi wala usajili wa udhamini.",
+    "proPreviewImage": "Muhtasari wa studio ya picha kwa kundi ya toleo la Pro lisilohitaji intaneti"
   },
   "phrases": {
     "copied": "Imenakiliwa.",

@@ -38,6 +38,10 @@ The mobile layout supports thirteen complete bundled languages: English, Japanes
 
 </details>
 
+## Optional Pro preview
+
+The free website includes an information-only preview of a future optional portable offline edition. Planned one-time pricing and future voluntary sponsorship are not active. There is no checkout, donation link, enrollment, payment collection, or public Pro code/package. The existing 11 online tools stay free.
+
 ## Privacy and limitations
 
 - No accounts, uploads, tracking, analytics, remote APIs or remote runtime dependencies.

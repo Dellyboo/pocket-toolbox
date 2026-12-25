@@ -94,7 +94,18 @@
     "tipAmount": "小费金额",
     "totalAmount": "总金额",
     "perPerson": "人均金额",
-    "compressNote": "压缩不一定能减小文件大小。输出为 JPG 时，透明区域将变为白色。"
+    "compressNote": "压缩不一定能减小文件大小。输出为 JPG 时，透明区域将变为白色。",
+    "proPreviewLink": "Pro 预览",
+    "proPreviewEyebrow": "即将推出 · 预览",
+    "proPreviewTitle": "BOXA Toolbox Pro · 离线版",
+    "proPreviewDesc": "可选的便携下载版正在开发中。现有 11 款在线工具将继续免费提供。",
+    "proPreviewBatch": "批量调整图片尺寸、压缩，并转换为 JPG/PNG/WebP 格式",
+    "proPreviewZip": "可下载单个处理结果，或包含 CSV 报告的 ZIP 压缩包",
+    "proPreviewOffline": "下载后可直接在桌面浏览器中打开，即使没有网络连接也能使用",
+    "proPreviewPrice": "计划定价：一次性支付 15 美元。尚未推出。",
+    "proPreviewSponsor": "未来可选赞助：每月 3、10 或 25 美元。赞助完全自愿，现有免费工具的使用权限不受赞助影响。",
+    "proPreviewWait": "目前不接受付款。此处仅提供信息，暂不支持购买结账或注册赞助。",
+    "proPreviewImage": "离线 Pro 批量图片工作室预览"
   },
   "phrases": {
     "copied": "已复制。",

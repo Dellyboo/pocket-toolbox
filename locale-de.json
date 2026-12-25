@@ -94,7 +94,18 @@
     "tipAmount": "Trinkgeldbetrag",
     "totalAmount": "Gesamtbetrag",
     "perPerson": "Pro Person",
-    "compressNote": "Die Komprimierung verkleinert die Datei nicht immer. Transparente Bereiche werden im JPG-Format weiß."
+    "compressNote": "Die Komprimierung verkleinert die Datei nicht immer. Transparente Bereiche werden im JPG-Format weiß.",
+    "proPreviewLink": "Pro-Vorschau",
+    "proPreviewEyebrow": "DEMNÄCHST · VORSCHAU",
+    "proPreviewTitle": "BOXA Toolbox Pro · Offline-Edition",
+    "proPreviewDesc": "Eine optionale, herunterladbare und portable Edition ist in Entwicklung. Die 11 Online-Werkzeuge bleiben kostenlos.",
+    "proPreviewBatch": "Größenänderung, Komprimierung und Konvertierung von Bildstapeln in die Formate JPG/PNG/WebP",
+    "proPreviewZip": "Einzelergebnisse oder ein ZIP-Archiv mit CSV-Bericht herunterladen",
+    "proPreviewOffline": "Das heruntergeladene Paket direkt in einem Desktop-Browser öffnen, auch offline",
+    "proPreviewPrice": "Geplanter Preis: einmalig 15 USD. Noch nicht verfügbar.",
+    "proPreviewSponsor": "Künftige freiwillige Unterstützung: 3, 10 oder 25 USD pro Monat. Die Unterstützung ist freiwillig; der Zugriff auf die bestehenden kostenlosen Werkzeuge ist davon unabhängig.",
+    "proPreviewWait": "Derzeit werden keine Zahlungen angenommen. Dies dient nur zur Information; weder ein Kauf noch eine Anmeldung zur finanziellen Unterstützung sind möglich.",
+    "proPreviewImage": "Vorschau des Offline-Studios zur Bildstapelverarbeitung der Pro-Edition"
   },
   "phrases": {
     "copied": "Kopiert.",

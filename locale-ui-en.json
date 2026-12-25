@@ -93,5 +93,16 @@
   "tipAmount": "Tip amount",
   "totalAmount": "Total amount",
   "perPerson": "Per person",
-  "compressNote": "Compression may not always reduce file size. Transparent areas become white in JPG output."
+  "compressNote": "Compression may not always reduce file size. Transparent areas become white in JPG output.",
+  "proPreviewLink": "Pro preview",
+  "proPreviewEyebrow": "COMING SOON · PREVIEW",
+  "proPreviewTitle": "BOXA Toolbox Pro · Offline Edition",
+  "proPreviewDesc": "An optional downloadable, portable edition in development. The 11 online tools stay free.",
+  "proPreviewBatch": "Batch image resizing, compression, and JPG/PNG/WebP conversion",
+  "proPreviewZip": "Download individual results or a ZIP archive with a CSV report",
+  "proPreviewOffline": "Open the downloaded package directly in a desktop browser, even offline",
+  "proPreviewPrice": "Planned price: US$15 one-time. Not yet available.",
+  "proPreviewSponsor": "Future optional sponsorship: US$3, US$10 or US$25 per month. Support is voluntary; access to the existing free tools will not depend on it.",
+  "proPreviewWait": "Not accepting payments yet. This is information only; no checkout or sponsorship enrollment is available.",
+  "proPreviewImage": "Preview of the offline Pro batch image studio"
 }
