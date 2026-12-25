@@ -1,7 +1,7 @@
-# Pocket Toolbox ✦
-**Small tasks. Made simple.** Eight everyday utilities in one mobile-friendly, bilingual web app.
+# BOXA Toolbox
+**Small tasks. Made simple.** Eight everyday utilities in one mobile-friendly, bilingual web app. Formerly Pocket Toolbox; the existing repository and demo URLs remain the same.
 
-[Open Pocket Toolbox](https://dellyboo.github.io/pocket-toolbox/)
+[Open BOXA Toolbox](https://dellyboo.github.io/pocket-toolbox/)
 
 - **Image resize:** Resize JPG/PNG/WebP, preserve aspect ratio, export via Canvas.
 - **Text cleanup:** Count words, grapheme clusters and lines; clean extra whitespace.
