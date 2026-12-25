@@ -1,12 +1,12 @@
 # BOXA Toolbox
 
-**Small tasks. Made simple.** Eight free everyday utilities in a mobile-friendly, Japanese/English web app. No account, upload, tracking, or runtime package installation.
+**Small tasks. Made simple.** Eleven free everyday utilities in a mobile-friendly, Japanese/English web app. No account, upload, tracking, or runtime package installation.
 
 [**Open the live toolbox →**](https://dellyboo.github.io/pocket-toolbox/) · [Report a bug](https://github.com/Dellyboo/pocket-toolbox/issues/new?template=bug.md) · [Request a feature](https://github.com/Dellyboo/pocket-toolbox/issues/new?template=feature.md)
 
-![Desktop English preview showing the text cleanup tool and the eight-tool navigation](docs/desktop-en.png)
+![Desktop English preview showing the text cleanup tool and the eleven-tool navigation](docs/desktop-en.png)
 
-## Eight tools, one private workspace
+## Eleven tools, one private workspace
 
 | Tool | What it does |
 |---|---|
@@ -18,13 +18,23 @@
 | QR maker | Encode a link or short text and download a black-on-white QR PNG with a four-module quiet zone. |
 | Date calculator | Calculate elapsed days, weeks, years, months and days, including leap years. |
 | Timer & stopwatch | Time focus sessions and elapsed tasks with pause/reset and elapsed-time-based accuracy. |
+| Percentage calculator | Find a percentage, ratio, or percentage change. |
+| Image compressor | Choose JPG/WebP quality, download the compressed image, compare original and output sizes. |
+| Bill splitter | Calculate an optional tip, total, and equally split per-person amount (display rounded to two decimals). |
 
-The mobile layout supports Japanese and English. Language follows the browser preference; a manual choice is remembered, with English as the fallback.
+The mobile layout supports thirteen complete bundled languages: English, Japanese, French, Spanish, German, Portuguese, Italian, Arabic (right-to-left), Hindi, Swahili, Kinyarwanda, Simplified Chinese, and Korean. Auto follows the ordered browser language preferences and recognizes regional variants (e.g., fr-CA, es-MX, pt-BR, zh-CN). Unsupported locales fall back to the next supported preference or English. Choose a language manually to remember it, or choose Automatic to return to browser detection. Traditional Chinese is not included; it follows normal fallback.
 
 <details>
 <summary>See the Japanese mobile preview</summary>
 
 <img src="docs/mobile-ja.png" width="390" alt="Japanese mobile BOXA Toolbox displaying a locally generated example QR code">
+
+</details>
+
+<details>
+<summary>See the Arabic mobile right-to-left preview</summary>
+
+<img src="docs/mobile-ar.png" width="320" alt="Arabic right-to-left BOXA Toolbox displaying a locally generated QR code">
 
 </details>
 
@@ -34,7 +44,7 @@ The mobile layout supports Japanese and English. Language follows the browser pr
 - Files, text and generated passwords stay in the browser; only the selected UI language is stored locally. Clipboard access happens only on explicit Copy.
 - Tools work without internet access **after the page and scripts have loaded**. Reopening the page offline is not guaranteed.
 - Use a password manager to store unique passwords. Password generation is not a security guarantee.
-- Contrast checking is not a complete accessibility audit. QR codes support text up to 500 UTF-8 bytes; scan the result before sharing.
+- Contrast checking is not a complete accessibility audit. QR codes support text up to 500 UTF-8 bytes; scan the result before sharing. Image compression can sometimes produce a larger file; the compressor limits images to 4096 pixels per dimension. Bill values are rounded for display; adjust individual payments for rounding where needed.
 
 ## Run locally
 
@@ -53,7 +63,7 @@ Open [http://localhost:8000](http://localhost:8000). You can also open `index.ht
 Node 18+ for pure-function tests:
 
 ```bash
-node --test tests/tools.test.cjs
+node --test tests/tools.test.cjs tests/locales.test.cjs
 ```
 
 Optional real Chromium browser tests:
@@ -64,7 +74,11 @@ npx playwright install chromium
 node tests/browser.mjs
 ```
 
-The browser suite uses a temporary local HTTP server and a separate QR decoder to verify encoded content. It exercises all tools at 320, 390 and 1440px in English and Japanese, automatic/manual locale handling and absence of external requests. Set `CHROMIUM_EXECUTABLE` if using an existing Chromium installation.
+The browser suite uses a temporary local secure browser fixture and a separate QR decoder to verify encoded content. It checks each locale at 320, 390 and 1440px and all eleven tools in English, Japanese, and Arabic, including actual download output, automatic/manual locale handling and absence of external requests. Set `CHROMIUM_EXECUTABLE` if using an existing Chromium installation.
+
+## Translate
+
+Edit the complete source JSON files (locale-*.json), then run **node scripts/build-locales.cjs** to update the bundled locales.js without network calls. Run the locale key validation test before submitting. Translation files are locally bundled, not machine-translated at runtime.
 
 ## Contribute
 

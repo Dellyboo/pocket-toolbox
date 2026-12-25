@@ -2,6 +2,14 @@
 
 Notable user-facing changes are listed here.
 
+## 1.1.0 — 2026-12-26
+
+- Eleven tools: added percentage calculator, image compressor and bill splitter.
+- Thirteen bundled interface languages, including right-to-left Arabic; automatic ordered browser-language matching with regional variants, manual selection, and an Automatic mode to clear the override.
+- Complete localized visible labels and dynamic tool messages; no runtime translation services.
+- Expanded locale and calculator unit tests and browser layout/function checks.
+- Verification: 11 unit tests; 39 actual Chromium language/viewport combinations (13 languages × 320, 390, and 1440 px); full eleven-tool regressions in English, Japanese, and Arabic; ordered locale fallback and no outbound requests.
+
 ## 1.0.0 — 2026-12-25
 
 First stable release of BOXA Toolbox, previously named Pocket Toolbox.
