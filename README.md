@@ -40,7 +40,7 @@ The mobile layout supports thirteen complete bundled languages: English, Japanes
 
 ## Optional Pro preview
 
-The free website includes an information-only preview of a future optional portable offline edition. Planned one-time pricing and future voluntary sponsorship are not active. There is no checkout, donation link, enrollment, payment collection, or public Pro code/package. The existing 11 online tools stay free.
+The free website includes information about the separately available optional portable offline edition. The 11 online tools stay free. Product information is linked on Gumroad, where the standalone edition is listed for US$15 one-time. Future voluntary sponsorship is not open yet. There is no checkout, donation link, enrollment, payment collection, or public Pro code/package on this free project site.
 
 ## Privacy and limitations
 
