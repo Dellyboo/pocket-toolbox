@@ -2,6 +2,14 @@
 
 Notable user-facing changes are listed here.
 
+## Unreleased — PDF Studio
+
+- Add a twelfth free utility: merge PDFs, extract selected pages, and create PDFs from JPG/PNG images without sending documents to a server.
+- Reorder input files, show localized status and errors, and download the result explicitly.
+- Local PDF engine and all 13 language bundles updated; the existing standalone Pro download remains unchanged.
+- Password-protected PDFs are not supported; page-only copies intentionally omit interactive document features.
+- Verification: 20 automated Node tests; 39 language/viewport browser checks and end-to-end downloads verified in English, Japanese and Arabic, including PDF merging, extraction and images. No external runtime requests during testing.
+
 ## 1.1.0 — 2026-12-26
 
 - Eleven tools: added percentage calculator, image compressor and bill splitter.
