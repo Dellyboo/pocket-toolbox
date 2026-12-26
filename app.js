@@ -9,7 +9,29 @@ function preferred(){return BoxaLocales.resolve(navigator.languages?.length?navi
 function switchLang(setting,save=false){localeSetting=languages[setting]?setting:'auto';locale=localeSetting==='auto'?preferred():localeSetting;const dict=BoxaLocales.catalog[locale];document.documentElement.lang=locale;document.documentElement.dir=locale==='ar'?'rtl':'ltr';document.querySelectorAll('[data-t]').forEach(e=>{e.textContent=dict.ui[e.dataset.t]??BoxaLocales.catalog.en.ui[e.dataset.t]??e.textContent;});document.querySelectorAll('[data-alt]').forEach(e=>{e.alt=dict.ui[e.dataset.alt]??BoxaLocales.catalog.en.ui[e.dataset.alt]??e.alt;});$('locale').value=localeSetting;$('locale').setAttribute('aria-label',dict.ui.language);document.title='BOXA Toolbox — '+t('titleSuffix');document.querySelector('meta[name=description]').content='BOXA Toolbox — '+t('description');document.querySelector('#tools').setAttribute('aria-label',t('toolsLabel'));document.querySelector('.tool-nav').setAttribute('aria-label',t('toolSelection'));if(save)try{if(localeSetting==='auto')localStorage.removeItem(localeKey);else localStorage.setItem(localeKey,localeSetting);}catch{}document.querySelectorAll('.status').forEach(e=>e.textContent='');textCount();calc();checkContrast();updateDates();renderTimer();$('qrCanvas').setAttribute('aria-label',t('qrAlt'));updatePercentage();updateBill();}
 for(const [code,name] of Object.entries(languages)){const option=new Option(name,code);option.lang=code;$('locale').add(option);}
 $('locale').addEventListener('change',()=>switchLang($('locale').value,true));window.addEventListener('languagechange',()=>{if(localeSetting==='auto')switchLang('auto');});
-const tabs=[...document.querySelectorAll('[data-tool]')];tabs.forEach(button=>button.addEventListener('click',()=>{tabs.forEach(b=>{const active=b===button;b.setAttribute('aria-pressed',String(active));$(b.dataset.tool).hidden=!active;});}));
+const tabs=[...document.querySelectorAll('[data-tool]')];
+function activateTool(id){
+  if(!tabs.some(button=>button.dataset.tool===id))return false;
+  tabs.forEach(button=>{const active=button.dataset.tool===id;button.setAttribute('aria-pressed',String(active));$(button.dataset.tool).hidden=!active;});
+  return true;
+}
+function syncToolFromLocation(){
+  const id=window.location.hash.slice(1);
+  if(!id)activateTool('image');
+  else activateTool(id);
+}
+tabs.forEach(button=>button.addEventListener('click',()=>{
+  const id=button.dataset.tool;
+  activateTool(id);
+  const hash='#'+id;
+  if(window.location.hash!==hash){
+    try{window.history.pushState(null,'',hash);}
+    catch{window.location.hash=hash;}
+  }
+}));
+window.addEventListener('hashchange',syncToolFromLocation);
+window.addEventListener('popstate',syncToolFromLocation);
+syncToolFromLocation();
 function textCount(){const stats=Pocket.counts($('textInput').value,locale);Object.entries(stats).forEach(([k,v])=>$(k).textContent=v);}
 $('textInput').addEventListener('input',textCount);$('clean').addEventListener('click',()=>{$('textInput').value=Pocket.clean($('textInput').value);textCount();});$('clear').addEventListener('click',()=>{$('textInput').value='';textCount();});
 async function copy(id,status){try{await navigator.clipboard.writeText($(id).value);$(status).textContent=t('copied');}catch{$(id).select();$(status).textContent=t('copyFail');}}

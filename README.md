@@ -1,6 +1,6 @@
 # BOXA Toolbox
 
-**Small tasks. Made simple.** Eleven free everyday utilities in a mobile-friendly, Japanese/English web app. No account, upload, tracking, or runtime package installation.
+**Small tasks. Made simple.** Eleven free everyday utilities in a mobile-friendly, web app with 13 languages. No account, upload, tracking, or runtime package installation.
 
 [**Open the live toolbox →**](https://dellyboo.github.io/pocket-toolbox/) · [Report a bug](https://github.com/Dellyboo/pocket-toolbox/issues/new?template=bug.md) · [Request a feature](https://github.com/Dellyboo/pocket-toolbox/issues/new?template=feature.md)
 
@@ -10,17 +10,19 @@
 
 | Tool | What it does |
 |---|---|
-| Image resize | Resize JPG, PNG or WebP, preserve aspect ratio and download a new image. |
-| Text cleanup | Count words, grapheme clusters and lines; tidy excess whitespace. |
-| Password maker | Generate cryptographically random passwords with configurable length and character groups. |
-| Unit converter | Convert commonly used length, weight, temperature and decimal data units. |
-| Color contrast | Check foreground/background WCAG contrast ratios for normal and large text. |
-| QR maker | Encode a link or short text and download a black-on-white QR PNG with a four-module quiet zone. |
-| Date calculator | Calculate elapsed days, weeks, years, months and days, including leap years. |
-| Timer & stopwatch | Time focus sessions and elapsed tasks with pause/reset and elapsed-time-based accuracy. |
-| Percentage calculator | Find a percentage, ratio, or percentage change. |
-| Image compressor | Choose JPG/WebP quality, download the compressed image, compare original and output sizes. |
-| Bill splitter | Calculate an optional tip, total, and equally split per-person amount (display rounded to two decimals). |
+| [Image resize](https://dellyboo.github.io/pocket-toolbox/#image) | Resize JPG, PNG or WebP, preserve aspect ratio and download a new image. |
+| [Text cleanup](https://dellyboo.github.io/pocket-toolbox/#text) | Count words, grapheme clusters and lines; tidy excess whitespace. |
+| [Password maker](https://dellyboo.github.io/pocket-toolbox/#password) | Generate cryptographically random passwords with configurable length and character groups. |
+| [Unit converter](https://dellyboo.github.io/pocket-toolbox/#convert) | Convert commonly used length, weight, temperature and decimal data units. |
+| [Color contrast](https://dellyboo.github.io/pocket-toolbox/#contrast) | Check foreground/background WCAG contrast ratios for normal and large text. |
+| [QR maker](https://dellyboo.github.io/pocket-toolbox/#qr) | Encode a link or short text and download a black-on-white QR PNG with a four-module quiet zone. |
+| [Date calculator](https://dellyboo.github.io/pocket-toolbox/#dates) | Calculate elapsed days, weeks, years, months and days, including leap years. |
+| [Timer & stopwatch](https://dellyboo.github.io/pocket-toolbox/#timer) | Time focus sessions and elapsed tasks with pause/reset and elapsed-time-based accuracy. |
+| [Percentage calculator](https://dellyboo.github.io/pocket-toolbox/#percent) | Find a percentage, ratio, or percentage change. |
+| [Image compressor](https://dellyboo.github.io/pocket-toolbox/#compress) | Choose JPG/WebP quality, download the compressed image, compare original and output sizes. |
+| [Bill splitter](https://dellyboo.github.io/pocket-toolbox/#bill) | Calculate an optional tip, total, and equally split per-person amount (display rounded to two decimals). |
+
+Each tool has a direct, shareable link. Opening it selects that tool immediately; links contain only the tool identifier, never your inputs, files, or generated passwords.
 
 The mobile layout supports thirteen complete bundled languages: English, Japanese, French, Spanish, German, Portuguese, Italian, Arabic (right-to-left), Hindi, Swahili, Kinyarwanda, Simplified Chinese, and Korean. Auto follows the ordered browser language preferences and recognizes regional variants (e.g., fr-CA, es-MX, pt-BR, zh-CN). Unsupported locales fall back to the next supported preference or English. Choose a language manually to remember it, or choose Automatic to return to browser detection. Traditional Chinese is not included; it follows normal fallback.
 
