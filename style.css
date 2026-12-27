@@ -8,6 +8,43 @@
 
 @media(max-width:480px){.bar{display:grid;grid-template-columns:minmax(0,1fr);gap:0;padding-block:8px}.bar .brand{padding-block:3px}.language-control{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;max-width:none;margin:8px 0 2px}.language-control select{flex:1;max-width:76%}.language-control>span{flex:none}}
 
+/* Compact tool-first landing view. Keep the private-by-design message, and put
+   working tool choices within reach before users have to scroll. */
+.bar{min-height:70px}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;max-width:none;padding:20px 0 12px}
+.hero>.eyebrow{flex:0 0 100%;margin:0;font-size:.68rem;line-height:1.2;letter-spacing:.12em}
+.hero h1,html[lang=ja] .hero h1,[lang=hi] .hero h1,[lang=ar] .hero h1{flex:0 0 100%;min-width:0;margin:0;font-size:clamp(1.7rem,3.2vw,2.6rem);line-height:1.15;white-space:normal;letter-spacing:-.035em}
+html[lang=ja] .hero h1,[lang=hi] .hero h1,[lang=ar] .hero h1{letter-spacing:0;line-height:1.22}
+.hero .lead{flex:0 0 100%;margin:2px 0 0;max-width:none;min-width:0;font-size:.94rem;line-height:1.45;overflow-wrap:anywhere}
+.hero .pill{margin:0;padding:4px 10px;font-size:.78rem;line-height:1.4;max-width:100%;overflow-wrap:anywhere}
+.hero .pro-preview-link{margin:0;min-height:44px;display:inline-flex;width:auto;font-size:.84rem}
+.sectionhead{gap:4px 12px}
+.sectionhead h2{font-size:1.38rem;line-height:1.25}
+.sectionhead span{font-size:.8rem}
+.tool-nav{gap:8px;margin:10px 0 16px}
+.tool-nav button{min-height:60px;padding:9px 11px;flex-direction:row;align-items:center;gap:9px;line-height:1.25;font-size:.94rem}
+.tool-nav button>span{flex:0 0 auto;font-size:1.25rem}
+.tool-nav button>strong{min-width:0;overflow-wrap:anywhere}
+@media(min-width:560px) and (max-width:759px){.tool-nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:480px){
+ .bar{display:flex;min-height:68px;gap:8px;flex-wrap:wrap;padding-block:6px}
+ .bar .brand{padding-block:2px;flex:1 1 auto}
+ .language-control{display:grid;gap:2px;width:auto;flex:0 1 min(42%,145px);min-width:96px;max-width:46%;margin:0;font-size:.68rem}
+ .language-control>span{overflow-wrap:anywhere}
+ .language-control select{max-width:100%;min-height:44px;font-size:.78rem;padding:6px 8px}
+ .hero{padding:12px 0 8px;gap:4px 10px}
+ .hero>.eyebrow{display:none}
+ .hero h1,html[lang=ja] .hero h1,[lang=hi] .hero h1,[lang=ar] .hero h1{font-size:clamp(1.5rem,6.1vw,1.8rem);line-height:1.2}
+ .hero .lead{font-size:.86rem;line-height:1.4}
+ .hero .pill{padding:3px 8px;font-size:.72rem}
+ .hero .pro-preview-link{font-size:.8rem}
+ .sectionhead h2{font-size:1.2rem}
+ .sectionhead span{font-size:.74rem}
+ .tool-nav{gap:6px;margin:8px 0 12px}
+ .tool-nav button{min-height:56px;padding:8px;gap:7px;font-size:.86rem}
+ .tool-nav button>span{font-size:1.12rem}
+}
+
 /* Non-payment information preview; the free utility panels remain unchanged. */
 .pro-preview-link{display:inline-flex;align-items:center;min-height:44px;margin-inline-start:12px;color:var(--accent);font-weight:720;font-size:.88rem;text-underline-offset:4px;overflow-wrap:anywhere;max-width:100%}
 .pro-preview{margin:32px 0 12px;background:white;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,4vw,36px);display:grid;gap:24px;grid-template-columns:minmax(0,1fr);scroll-margin-top:12px}
