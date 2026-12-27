@@ -1,0 +1,4 @@
+.pdf-compress-addon{border-top:1px solid var(--line,#c9d6cf);margin-top:1.5rem;padding-top:1.25rem;min-width:0}
+.pdf-compress-addon h3{font-size:1.3rem;line-height:1.25;margin:0}
+.pdf-compress-addon .fields{grid-template-columns:minmax(0,1fr)}
+#docMetrics,#docCompressMetrics{overflow-wrap:anywhere}

@@ -52,3 +52,25 @@ html[lang=ja] .hero h1,[lang=hi] .hero h1,[lang=ar] .hero h1{letter-spacing:0;li
 @media(min-width:900px){.pro-preview{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr)}}@media(max-width:480px){.pro-preview-link{margin-inline-start:0;display:flex;width:max-content}}
 
 .preview-product-info a{color:var(--accent);font-weight:700;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+/* PDF Studio keeps file order and actions readable on narrow screens. */
+.pdf-list{padding:0;list-style:none;margin:12px 0;display:grid;gap:8px}
+.pdf-list li{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:12px;padding:8px 10px;min-width:0}
+.pdf-list li>span{min-width:0;overflow-wrap:anywhere;font-size:.9rem;font-weight:650}
+.pdf-file-actions{display:flex;gap:5px;flex:none}
+.pdf-file-actions button{min-width:40px;min-height:44px;padding:6px 10px;font-size:1rem}
+.pdf-download{min-height:44px;border-radius:10px;background:#e0f3e9;color:var(--accent);border:1px solid #b7d8c5;text-decoration:none;font-weight:700;display:inline-flex;align-items:center;padding:10px 14px}
+@media(max-width:420px){.pdf-list li{flex-wrap:wrap}.pdf-file-actions{margin-inline-start:auto}}
+
+/* Group related operations behind one landing card, preserving direct tool links. */
+.tool-modes{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 12px;scroll-margin-top:12px;min-width:0}
+.mode-switcher{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-width:0}
+.mode-switcher button{min-height:44px;padding:8px 12px;font-size:.88rem;line-height:1.25;overflow-wrap:anywhere;max-width:100%}
+.mode-switcher button[aria-pressed=true]{background:#e0f3e9;color:var(--brand-dark);border-color:#91bca2;font-weight:800}
+.all-tools-link{display:inline-flex;align-items:center;min-height:44px;margin-inline-start:auto;color:var(--accent);text-underline-offset:4px;font-size:.85rem;font-weight:700}
+.panel{scroll-margin-top:12px}
+@media(max-width:480px){.tool-modes{gap:4px;margin-bottom:8px}.mode-switcher button{font-size:.8rem;padding:7px 9px}}
+/* Long translated labels and filenames must never cause horizontal scrolling. */
+.panel h2,.panel h3,.panel p,.panel label>span,.mode-switcher button,.tool-nav button>strong{overflow-wrap:anywhere;hyphens:auto}
+.panel h2{font-size:clamp(1.4rem,5.2vw,1.75rem)}
+.tool-nav button>span{font-variant-emoji:text}
+@media(max-width:360px){.tool-nav button{font-size:.81rem}.tool-nav button>span{font-size:1.05rem}}

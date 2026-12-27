@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+ <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101820"/><stop offset="1" stop-color="#123d30"/></linearGradient><radialGradient id="glow" cx=".83" cy=".12" r=".9"><stop stop-color="#235e48" stop-opacity=".65"/><stop offset="1" stop-color="#235e48" stop-opacity="0"/></radialGradient></defs>
+ <path fill="url(#bg)" d="M0 0H1200V630H0Z"/><path fill="url(#glow)" d="M0 0H1200V630H0Z"/>
+ <g font-family="Arial, sans-serif"><text x="77" y="129" fill="#fff" font-size="82" font-weight="900" letter-spacing="-7">boxa<tspan fill="#2dd881">.</tspan></text><text x="78" y="163" font-size="17" font-weight="bold" letter-spacing="6" fill="#b8d4c9">TECHNOLOGIES</text>
+ <rect x="78" y="232" width="1044" height="4" rx="2" fill="#2dd881"/>
+ <text x="77" y="340" font-size="74" font-weight="bold" fill="#fff">BOXA Toolbox</text>
+ <text x="78" y="411" font-size="45" font-weight="bold" fill="#2dd881">12 everyday tool categories.</text>
+ <text x="78" y="478" font-size="32" fill="#b8d4c9">Private files. Optional online tools.</text>
+ <text x="78" y="568" font-weight="bold" font-size="24" fill="#b8d4c9">13 LANGUAGES  •  PRIVATE BY DESIGN</text>
+ <rect x="1010" y="488" width="102" height="102" rx="24" fill="#2dd881"/><text x="1061" y="558" fill="#101820" font-size="58" text-anchor="middle" font-weight="900">b.</text></g>
+</svg>

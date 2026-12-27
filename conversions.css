@@ -1,0 +1,20 @@
+/* Self-contained conversion UI; keep all controls keyboard friendly. */
+.cv-panel{min-width:0}
+.cv-panel .cv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 14px}
+.cv-panel .cv-grid label{min-width:0}
+.cv-panel .cv-grid label span{overflow-wrap:anywhere}
+.cv-panel .cv-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.cv-panel .cv-actions button{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.cv-panel .cv-disclosure{padding:12px;background:#eff8f2;border:1px solid #bed7c6;border-radius:10px;overflow-wrap:anywhere}
+.cv-panel .cv-note{font-size:.88rem;color:var(--muted);overflow-wrap:anywhere}
+.cv-panel .cv-check{display:flex;gap:9px;align-items:center;min-height:44px}
+.cv-panel .cv-check span{margin:0}
+.cv-panel .cv-check input{margin:0;min-width:20px}
+.cv-panel .cv-results{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0}
+.cv-panel .cv-results>div,.cv-panel .cv-output{background:#e8f0eb;border-radius:12px;padding:12px;min-width:0;overflow-wrap:anywhere}
+.cv-panel .cv-results span,.cv-panel .cv-output>span{display:block;color:var(--muted);font-size:.85rem;font-weight:700}
+.cv-panel .cv-results output,.cv-panel .cv-output output,.cv-panel .cv-output>div{display:block;font-size:clamp(1.08rem,3.5vw,1.8rem);line-height:1.4;font-weight:750;overflow-wrap:anywhere}
+.cv-panel a{color:var(--accent);font-weight:650}
+.cv-panel #cvZoneResult>p{margin:.4em 0}
+.cv-panel #cvZoneResult>p small{display:block;font-size:.8em;font-weight:500}
+@media(max-width:480px){.cv-panel .cv-grid{grid-template-columns:minmax(0,1fr);gap:0}.cv-panel .cv-results{grid-template-columns:minmax(0,1fr)}}

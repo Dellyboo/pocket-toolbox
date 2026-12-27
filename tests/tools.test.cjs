@@ -8,3 +8,10 @@ test('timer values rely on elapsed timestamps rather than interval ticks',()=>{a
 test('vendored QR encoder handles UTF-8 and creates a valid-size matrix',()=>{const qr=require('../vendor/qrcode.js');qr.stringToBytes=text=>Array.from(new TextEncoder().encode(text));const code=qr(0,'M');code.addData('こんにちは 🌍','Byte');code.make();assert.ok(code.getModuleCount()>=21);assert.equal((code.getModuleCount()-21)%4,0);assert.equal(code.isDark(0,0),true);});
 test('percentage calculator handles all three modes and rejects zero denominators',()=>{assert.equal(P.percentage('of',20,150),30);assert.equal(P.percentage('is',30,150),20);assert.equal(P.percentage('change',100,150),50);assert.equal(P.percentage('change',-100,-50),50);assert.ok(Number.isNaN(P.percentage('change',0,3)));assert.ok(Number.isNaN(P.percentage('is',1,0)));});
 test('bill split and input validation',()=>{assert.deepEqual(P.splitBill(100,15,4),{gratuity:15,total:115,each:28.75});assert.deepEqual(P.splitBill(90,0,3),{gratuity:0,total:90,each:30});assert.equal(P.splitBill(90,0,1.5),null);assert.equal(P.splitBill(-1,10,2),null);assert.equal(P.splitBill(10,0,0),null);});
+
+test('PNG quality 100 is unchanged; lossy quantization preserves alpha and reduces colors',()=>{
+ const P=require('../tools.js');const rgba=new Uint8ClampedArray([78,123,231,160,3,5,7,0]);
+ const exact=rgba.slice();P.quantizePNG(exact,100);assert.deepEqual(exact,rgba);
+ const lossy=P.quantizePNG(rgba.slice(),15);assert.equal(lossy[3],160);assert.equal(lossy[7],0);assert.deepEqual(Array.from(lossy.slice(4)),[0,0,0,0]);assert.notDeepEqual(lossy,rgba);
+ assert.throws(()=>P.quantizePNG(rgba.slice(),0));
+});

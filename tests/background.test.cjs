@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict'), c=require('../background-core.js');
+const grid=(w,h,fn)=>new Uint8ClampedArray(Array.from({length:w*h},(_,i)=>fn(i%w,Math.floor(i/w))).flat());
+const a=(data,w,x,y)=>data[(y*w+x)*4+3];
+const p=grid(12,10,(x,y)=>x>=2&&x<=9&&y>=2&&y<=7&&!(x>=4&&x<=7&&y>=4&&y<=5)?[20,80,160,255]:[255,255,255,255]);
+assert.deepEqual(c.estimate(p,12,10),[255,255,255]);
+const r=c.remove(p,12,10,[255,255,255],36,20);
+assert.equal(a(p,12,0,0),0);assert.equal(a(p,12,2,2),255);assert.equal(a(p,12,5,5),255);assert.equal(r.changed,72);
+const f=grid(3,1,(x)=>[[250,255,255,255],[225,255,255,255],[150,0,0,255]][x]);c.remove(f,3,1,[255,255,255],20,20);assert.equal(a(f,3,0,0),0);assert.equal(a(f,3,1,0),128);assert.equal(a(f,3,2,0),255);
+const z=grid(3,3,(x,y)=>x===1&&y===1?[0,255,0,128]:[0,0,0,0]);c.remove(z,3,3,[255,255,255],10,0);assert.equal(a(z,3,1,1),128);assert.deepEqual(c.estimate(z,3,3),[255,255,255]); 
+const white=grid(5,5,()=>[255,255,255,255]);assert.equal(c.remove(white,5,5,[255,255,255],0,0).percent,100);
+const black=grid(5,5,()=>[0,0,0,255]);assert.equal(c.remove(black,5,5,[255,255,255],0,0).percent,0);
+assert.throws(()=>c.remove([],5000,1,[0,0,0],0,0));assert.throws(()=>c.remove(black,5,5,[0,0,0],181,0));
+console.log('Core assertions passed: estimate, flood, enclosed subject, feather, alpha, all, none, validation');

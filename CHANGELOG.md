@@ -2,6 +2,19 @@
 
 Notable user-facing changes are listed here.
 
+## Unreleased — Toolbox vNext
+
+- Add a twelfth free utility: merge PDFs, extract selected pages, and create PDFs from JPG/PNG images without sending documents to a server.
+- Reorder input files, show localized status and errors, and download the result explicitly.
+- Local PDF engine and all 13 language bundles updated; the existing standalone Pro download remains unchanged.
+- Password-protected PDFs are not supported; page-only copies intentionally omit interactive document features.
+- Verification: 20 automated Node tests; 39 language/viewport browser checks and end-to-end downloads verified in English, Japanese and Arabic, including PDF merging, extraction and images. No external runtime requests during testing.
+
+- Consolidate the landing screen into twelve everyday categories; all original direct links remain available.
+- Add text-only document conversion and lossy PDF compression, PNG compression, automatic plain-background removal, media MP3/WAV/GIF conversion, QR menu/Wi-Fi/vCard, text case conversion and local comparison, currency/time-zone conversion, consent-based network measurements and private link cleaning.
+- Preserve the compact layout and 13 language bundles. Optional online tools clearly disclose provider access and do not transmit user files.
+- No generalized AI background removal, web-wide plagiarism detection, AI-authorship checker or persistent URL shortener is claimed.
+
 ## 1.1.0 — 2026-12-26
 
 - Eleven tools: added percentage calculator, image compressor and bill splitter.

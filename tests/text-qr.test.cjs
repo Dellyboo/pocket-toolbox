@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict');const api=require('../text-qr-addon.js');
+assert.equal(api.changeCase('élève ÇA ja 日本語','upper','fr'),'ÉLÈVE ÇA JA 日本語');
+assert.equal(api.changeCase('ÉLÈVE ÇA','lower','fr'),'élève ça');
+assert.equal(api.changeCase('école À paris','title','fr'),'École À Paris');
+assert.equal(api.changeCase('bonjour. déjà?', 'sentence','fr'),'Bonjour. Déjà?');
+assert.equal(api.changeCase('😀. 一緒に!','upper','ja'),'😀. 一緒に!');
+assert.deepEqual(api.similarity('UN un Deux.','un deux trois','fr'),{common:2,a:3,b:3,score:2*2/6});
+assert.throws(()=>api.similarity('','one'),/emptyText/);
+assert.throws(()=>api.similarity('x'.repeat(100001),'one'),/tooLongText/);
+assert.throws(()=>api.menuPayload('javascript:alert(1)'),/urlInvalid/);
+assert.throws(()=>api.menuPayload('https://user:pass@example.com'),/urlInvalid/);

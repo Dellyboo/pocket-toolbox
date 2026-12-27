@@ -1,101 +1,83 @@
 # BOXA Toolbox
 
-**Small tasks. Made simple.** Eleven free everyday utilities in a mobile-friendly, web app with 13 languages. No account, upload, tracking, or runtime package installation.
+**Small tasks. Made simple.** Twelve principal categories, twenty directly shareable tool panels, and 13 local UI languages, in a responsive, privacy-first browser app.
 
-[**Open the live toolbox →**](https://dellyboo.github.io/pocket-toolbox/) · [Report a bug](https://github.com/Dellyboo/pocket-toolbox/issues/new?template=bug.md) · [Request a feature](https://github.com/Dellyboo/pocket-toolbox/issues/new?template=feature.md)
+[**Open BOXA Toolbox →**](https://dellyboo.github.io/pocket-toolbox/) · [Report a bug](https://github.com/Dellyboo/pocket-toolbox/issues/new?template=bug.md) · [Request a feature](https://github.com/Dellyboo/pocket-toolbox/issues/new?template=feature.md)
 
-![Desktop English preview showing the text cleanup tool and the eleven-tool navigation](docs/desktop-en.png)
+## Twelve everyday categories
 
-## Eleven tools, one private workspace
-
-| Tool | What it does |
+| Category | Functions |
 |---|---|
-| [Image resize](https://dellyboo.github.io/pocket-toolbox/#image) | Resize JPG, PNG or WebP, preserve aspect ratio and download a new image. |
-| [Text cleanup](https://dellyboo.github.io/pocket-toolbox/#text) | Count words, grapheme clusters and lines; tidy excess whitespace. |
-| [Password maker](https://dellyboo.github.io/pocket-toolbox/#password) | Generate cryptographically random passwords with configurable length and character groups. |
-| [Unit converter](https://dellyboo.github.io/pocket-toolbox/#convert) | Convert commonly used length, weight, temperature and decimal data units. |
-| [Color contrast](https://dellyboo.github.io/pocket-toolbox/#contrast) | Check foreground/background WCAG contrast ratios for normal and large text. |
-| [QR maker](https://dellyboo.github.io/pocket-toolbox/#qr) | Encode a link or short text and download a black-on-white QR PNG with a four-module quiet zone. |
-| [Date calculator](https://dellyboo.github.io/pocket-toolbox/#dates) | Calculate elapsed days, weeks, years, months and days, including leap years. |
-| [Timer & stopwatch](https://dellyboo.github.io/pocket-toolbox/#timer) | Time focus sessions and elapsed tasks with pause/reset and elapsed-time-based accuracy. |
-| [Percentage calculator](https://dellyboo.github.io/pocket-toolbox/#percent) | Find a percentage, ratio, or percentage change. |
-| [Image compressor](https://dellyboo.github.io/pocket-toolbox/#compress) | Choose JPG/WebP quality, download the compressed image, compare original and output sizes. |
-| [Bill splitter](https://dellyboo.github.io/pocket-toolbox/#bill) | Calculate an optional tip, total, and equally split per-person amount (display rounded to two decimals). |
+| [PDF Studio](https://dellyboo.github.io/pocket-toolbox/#pdf) | Merge PDFs; split/extract selected pages; JPG/PNG to PDF; [lossy PDF compression](https://dellyboo.github.io/pocket-toolbox/#pdfcompress). |
+| [Document converter](https://dellyboo.github.io/pocket-toolbox/#docconvert) | Readable PDF text to editable DOCX, DOCX main text to raster PDF, and selected PDF page to JPG. |
+| [Image Studio](https://dellyboo.github.io/pocket-toolbox/#image) | Resize/convert JPG, PNG, WebP; [compress](https://dellyboo.github.io/pocket-toolbox/#compress); color contrast. |
+| [Background remover](https://dellyboo.github.io/pocket-toolbox/#background) | Automatically sample and remove plain, edge-connected backgrounds; adjustable tolerance/feathering; transparent PNG. |
+| [Media converter](https://dellyboo.github.io/pocket-toolbox/#media) | Browser-supported video/audio to MP3 or WAV; video clips to animated GIF. |
+| [QR maker](https://dellyboo.github.io/pocket-toolbox/#qr) | URLs, menu URLs, text, Wi-Fi and contact vCards. |
+| [Internet speed test](https://dellyboo.github.io/pocket-toolbox/#speed) | On-demand HTTP latency, download and upload estimates via Cloudflare. |
+| [Converters](https://dellyboo.github.io/pocket-toolbox/#convert) | Units, manual or optional dated currency reference rates, and DST-aware time zones. |
+| [Text tools](https://dellyboo.github.io/pocket-toolbox/#text) | Word/grapheme/line count, whitespace cleanup, case conversion, and local comparison of two pasted texts. |
+| [Passwords and links](https://dellyboo.github.io/pocket-toolbox/#password) | Secure-random password maker; private link cleaning. |
+| [Date and timer](https://dellyboo.github.io/pocket-toolbox/#dates) | Date difference, countdown, stopwatch. |
+| [Quick calculators](https://dellyboo.github.io/pocket-toolbox/#percent) | Percentage calculations and equal bill splitting. |
 
-Each tool has a direct, shareable link. Opening it selects that tool immediately; links contain only the tool identifier, never your inputs, files, or generated passwords.
+All existing tool fragments remain valid, and none of them include the user's input. Related tools share a compact landing-page card and have a clear secondary mode selector.
 
-The mobile layout supports thirteen complete bundled languages: English, Japanese, French, Spanish, German, Portuguese, Italian, Arabic (right-to-left), Hindi, Swahili, Kinyarwanda, Simplified Chinese, and Korean. Auto follows the ordered browser language preferences and recognizes regional variants (e.g., fr-CA, es-MX, pt-BR, zh-CN). Unsupported locales fall back to the next supported preference or English. Choose a language manually to remember it, or choose Automatic to return to browser detection. Traditional Chinese is not included; it follows normal fallback.
+## Privacy and network use
 
-<details>
-<summary>See the Japanese mobile preview</summary>
+- Document, image, media, QR, password, link cleaning and text operations run locally. Files and text are not uploaded. Local libraries are hosted alongside the website; some advanced tools fetch their engine/asset files on first use. These tools work offline after their required assets have loaded; offline reopening is not guaranteed.
+- There are no BOXA accounts, analytics trackers, or background network tests. The language preference is the only app setting stored.
+- **Internet speed** explicitly requires permission to contact the Cloudflare measurement endpoint. Only generated test bytes are sent, not files or text. The service receives ordinary IP/network information. This is HTTP latency and throughput estimation, not ICMP ping or a guaranteed speed.
+- **Currency** can be calculated manually offline. A separate explicit action sends the two currency codes to Frankfurter for a dated reference rate; the amount stays local. These are reference rates, not bank quotes or real-time FX prices. If the API is unavailable, manual entry still works.
+- Passwords and Wi-Fi QR contents are sensitive: the browser does not upload them, but anyone who scans a Wi-Fi QR may obtain the password. Share only with trusted people.
+- The link cleaner removes known tracking parameters locally and refuses likely signed/tokenized URLs. It does not create permanent shortened URLs, which would require a hosted redirect/storage service.
 
-<img src="docs/mobile-ja.png" width="390" alt="Japanese mobile BOXA Toolbox displaying a locally generated example QR code">
+## Practical limits
 
-</details>
+- PDF merge/split/image-to-PDF: 10 files, 50 MiB total, 500 pages. Output is page-only; forms, links, comments, bookmarks and signatures are not preserved.
+- Document conversion/PDF compression: up to 25 MiB, 50 pages, and 200,000 characters. Encrypted or restricted files are rejected. PDF→Word extracts readable text only; no OCR, original tables or layout. DOCX→PDF extracts main text and produces raster pages. Lossy PDF compression reduces image-heavy PDFs by rasterizing pages to JPEG; search, links, forms, tags and signatures are lost. Keep originals; output may be larger.
+- Image: browser-supported JPG, PNG, WebP, up to 4096px per side. PNG quality below 100 reduces colors while preserving alpha; JPG removes transparency. Output may be larger. Plain-background removal is not general AI subject segmentation and can fail when backgrounds are busy or match the subject.
+- Media: up to 50 MiB input; audio up to two minutes; GIF clips up to 12 seconds, source up to ten minutes, maximum side 480px and capped frame rate. Format support depends on the browser. GIF output is silent and may be larger.
+- Text comparison measures local token overlap between two texts, not web-wide plagiarism or AI authorship detection. It cannot determine authorship.
+- QR input capped at 500 UTF-8 bytes; test scans before distribution. Bill values are rounded for display; adjust final individual payments as needed.
 
-<details>
-<summary>See the Arabic mobile right-to-left preview</summary>
+## Optional Pro edition
 
-<img src="docs/mobile-ar.png" width="320" alt="Arabic right-to-left BOXA Toolbox displaying a locally generated QR code">
+The existing separately available Pro Offline Edition contains its original 11 tools and batch-image processing. It is available on [Gumroad for US$15, one time](https://duvetdreams4.gumroad.com/l/ebdnib). All free website categories remain free. Sponsorships are not open; the free site does not collect payments.
 
-</details>
+## Languages
 
-## Optional Pro preview
-
-The free website includes information about the separately available optional portable offline edition. The 11 online tools stay free. Product information is linked on Gumroad, where the standalone edition is listed for US$15 one-time. Future voluntary sponsorship is not open yet. There is no checkout, donation link, enrollment, payment collection, or public Pro code/package on this free project site.
-
-## Privacy and limitations
-
-- No accounts, uploads, tracking, analytics, remote APIs or remote runtime dependencies.
-- Files, text and generated passwords stay in the browser; only the selected UI language is stored locally. Clipboard access happens only on explicit Copy.
-- Tools work without internet access **after the page and scripts have loaded**. Reopening the page offline is not guaranteed.
-- Use a password manager to store unique passwords. Password generation is not a security guarantee.
-- Contrast checking is not a complete accessibility audit. QR codes support text up to 500 UTF-8 bytes; scan the result before sharing. Image compression can sometimes produce a larger file; the compressor limits images to 4096 pixels per dimension. Bill values are rounded for display; adjust individual payments for rounding where needed.
+English, Japanese, French, Spanish, German, Portuguese, Italian, Arabic (RTL), Hindi, Swahili, Kinyarwanda, Simplified Chinese and Korean. Automatic preference follows the browser's supported languages. Select a language manually whenever needed.
 
 ## Run locally
 
-Requires a browser; Python is optional for serving files.
+Use a local HTTP server (required for advanced browser modules and workers):
 
-```bash
+```sh
 git clone https://github.com/Dellyboo/pocket-toolbox.git
 cd pocket-toolbox
 python3 -m http.server 8000
 ```
 
-Open [http://localhost:8000](http://localhost:8000). You can also open `index.html` directly. No build step, backend or runtime installation is required. The QR encoder is vendored locally. HTTPS or localhost is recommended for clipboard access.
+Open http://localhost:8000. No build step or paid service is required.
 
 ## Tests
 
-Node 18+ for pure-function tests:
-
-```bash
-node --test tests/tools.test.cjs tests/locales.test.cjs
-```
-
-Optional real Chromium browser tests:
-
-```bash
-npm install --no-save playwright jsqr@1.4.0
+```sh
+node --test tests/*.test.cjs
+# Optional real Chromium tests (install tooling outside the app):
+npm install --no-save playwright jsqr
 npx playwright install chromium
 node tests/browser.mjs
 ```
 
-The browser suite uses a temporary local secure browser fixture and a separate QR decoder to verify encoded content. It checks each locale at 320, 390 and 1440px and all eleven tools in English, Japanese, and Arabic, including actual download output, automatic/manual locale handling and absence of external requests. Set `CHROMIUM_EXECUTABLE` if using an existing Chromium installation.
+The core browser suite checks 13 locales at 320px, 390px and 1440px, every panel, direct links, existing tools, image downloads and real PDF files. New modules were also tested with actual local document/media conversions, QR decoding, and a synthetic/CC0 background-removal test; the speed-test UI and currency success/error flow were tested with controlled network fixtures. Cloudflare's live measurement endpoints were verified with small generated test payloads; the live currency endpoint timed out during validation, and manual rates work independently.
 
-## Translate
+## Licenses and sources
 
-Edit the complete source JSON files (locale-*.json), then run **node scripts/build-locales.cjs** to update the bundled locales.js without network calls. Run the locale key validation test before submitting. Translation files are locally bundled, not machine-translated at runtime.
-
-## Contribute
-
-Bug reports, accessibility fixes, translations and practical utility improvements are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md), and check the [open issues](https://github.com/Dellyboo/pocket-toolbox/issues) for existing discussions. See [CHANGELOG.md](CHANGELOG.md) for release notes.
-
-For static hosting, configure Pages to deploy from your default branch and root folder. Relative paths support project sites and custom domains.
-
-## License and branding
-
-The software code is [MIT-licensed](LICENSE). BOXA Technologies names, wordmark, brand marks and logo artwork (including the favicon, social preview and screenshots containing the marks) are reserved to their owner; the software license does not grant permission to use them as another product’s branding.
-
-The bundled [QR Code Generator for JavaScript v1.4.4](https://github.com/kazuhikoarase/qrcode-generator) (Kazuhiko Arase) is also MIT-licensed; see [its license](vendor/LICENSE-qrcode-generator.txt).
-
-Formerly Pocket Toolbox; the original repository and demo URLs are intentionally retained.
+- App code [MIT](LICENSE); BOXA names and visual branding are not licensed as third-party trademarks.
+- Vendored QR Code Generator for JavaScript 1.4.4: [MIT notice](vendor/LICENSE-qrcode-generator.txt).
+- pdf-lib 1.17.1: [MIT notice](vendor/LICENSE-pdf-lib.txt) and dependency notices under vendor/.
+- PDF.js 5.6.205: [Apache-2.0 notice](vendor/pdfjs/LICENSE), CMap, font, ICC and WASM notices under vendor/pdfjs. CMap and standard-font binaries are packed losslessly in bounded local asset files with original names, offsets and checksums; `scripts/pack-pdfjs-assets.py` reproduces these from the upstream distribution.
+- MP3 / GIF encoders: [local notices and LGPL/MIT licenses](vendor/media/NOTICE.md); [corresponding LAME source](vendor/media/lamejs-1.2.1-source.tar.gz).
+- Optional external services: [Cloudflare Speed Test](https://speed.cloudflare.com/about), [Cloudflare privacy](https://www.cloudflare.com/privacypolicy/), [Frankfurter reference-rate API](https://frankfurter.dev/).
