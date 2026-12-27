@@ -5,6 +5,19 @@ let locale='en',image=null,previewUrl=null,localeSetting='auto';
 const entryTool=document.body.dataset.entryTool||'',entryTitle=document.title;
 const seoLabels=[...document.querySelectorAll('[data-seo-label]')].map(e=>[e,e.textContent]);
 const languages=BoxaLocales.languages;
+// Relevant, optional paid upgrade; no checkout embed, tracking or blocking of free tools.
+for(const id of ['image','compress']){
+ const panel=document.getElementById(id);
+ if(!panel)continue;
+ const aside=document.createElement('aside');aside.className='pro-context';
+ const copy=document.createElement('div');
+ const title=document.createElement('strong');title.dataset.t='proPreviewBatch';
+ const price=document.createElement('span');price.dataset.t='proPreviewPrice';
+ copy.append(title,price);
+ const link=document.createElement('a');link.href='https://duvetdreams4.gumroad.com/l/ebdnib';link.target='_blank';link.rel='noopener noreferrer';link.dataset.t='proPreviewProductLink';
+ aside.append(copy,link);panel.append(aside);
+}
+
 const t=key=>BoxaLocales.catalog[locale].phrases[key]??BoxaLocales.catalog.en.phrases[key]??key;
 function storedPreference(){try{const saved=localStorage.getItem(localeKey);return languages[saved]?saved:'auto';}catch{return'auto';}}
 function preferred(){return BoxaLocales.resolve(navigator.languages?.length?navigator.languages:[navigator.language]);}

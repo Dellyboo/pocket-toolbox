@@ -85,3 +85,10 @@ html[lang=ja] .hero h1,[lang=hi] .hero h1,[lang=ar] .hero h1{letter-spacing:0;li
 [data-entry-tool] .tool-nav,[data-entry-tool] #toolModes,[data-entry-tool] .sectionhead{display:none!important}
 [data-entry-tool] .direct-hero{padding:8px 0 16px}
 [data-entry-tool] .direct-hero .all-tools-link{flex:0 0 100%;margin:0;min-height:44px}
+/* Relevant paid offline batch option, below the complete free image workflow. */
+.pro-context{margin-top:18px;padding:12px 14px;border:1px solid #b7d8c5;border-radius:12px;background:#f0f9f3;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;min-width:0;overflow-wrap:anywhere}
+.pro-context>div{flex:1 1 240px;min-width:0}
+.pro-context strong,.pro-context span{display:block}
+.pro-context strong{font-size:.92rem;color:var(--brand-dark)}
+.pro-context span{font-size:.83rem;color:var(--muted);margin-top:3px}
+.pro-context a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-size:.84rem;font-weight:750;text-underline-offset:4px}
