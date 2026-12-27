@@ -2,18 +2,18 @@
 
 Notable user-facing changes are listed here.
 
-## Unreleased — Toolbox vNext
+## 1.2.0 — 2026-12-27
 
-- Add a twelfth free utility: merge PDFs, extract selected pages, and create PDFs from JPG/PNG images without sending documents to a server.
-- Reorder input files, show localized status and errors, and download the result explicitly.
-- Local PDF engine and all 13 language bundles updated; the existing standalone Pro download remains unchanged.
-- Password-protected PDFs are not supported; page-only copies intentionally omit interactive document features.
-- Verification: 20 automated Node tests; 39 language/viewport browser checks and end-to-end downloads verified in English, Japanese and Arabic, including PDF merging, extraction and images. No external runtime requests during testing.
-
-- Consolidate the landing screen into twelve everyday categories; all original direct links remain available.
-- Add text-only document conversion and lossy PDF compression, PNG compression, automatic plain-background removal, media MP3/WAV/GIF conversion, QR menu/Wi-Fi/vCard, text case conversion and local comparison, currency/time-zone conversion, consent-based network measurements and private link cleaning.
-- Preserve the compact layout and 13 language bundles. Optional online tools clearly disclose provider access and do not transmit user files.
-- No generalized AI background removal, web-wide plagiarism detection, AI-authorship checker or persistent URL shortener is claimed.
+- Group the existing utilities and new capabilities into 12 compact landing-page categories with 20 directly shareable panels. All earlier tool links remain valid.
+- Add PDF merging, page extraction, image-to-PDF creation and lossy PDF compression; convert readable PDF text to DOCX, DOCX main text to PDF, and selected PDF pages to JPG.
+- Expand Image Studio with PNG compression; add plain-background removal and transparent PNG export.
+- Add media conversion from supported audio/video files to MP3 or WAV, and video clips to GIF.
+- Expand QR generation with menu links, Wi-Fi and contact vCards; add Unicode case conversion, counts and local text overlap comparison.
+- Add unit, currency and time-zone tools, opt-in HTTP speed testing and local link cleaning.
+- Retain 13 localized interfaces, automatic browser-language selection, mobile layout, and the original tools including password generation, timer, and calculators.
+- Local file processing requires no account or upload. Online speed testing and reference exchange-rate queries connect only on request.
+- Verification: 32 automated unit tests, 39 real browser locale/viewport checks, end-to-end regressions in English, Japanese and Arabic, and live Japanese PDF-to-DOCX download.
+- Limits: document conversion is text-only, without layout preservation or OCR; PDF compression is lossy; plain-background removal is not general-purpose subject segmentation. Text overlap is not AI authorship or plagiarism detection. Link cleaning is not permanent URL shortening. Existing separately sold Pro Offline Edition remains unchanged.
 
 ## 1.1.0 — 2026-12-26
 
