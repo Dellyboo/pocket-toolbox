@@ -16,7 +16,7 @@ async function regression(page,code){const result=await page.evaluate(async(tool
  tool('text');input('textInput','  hello   world ');$('clean').click();checks.cleaned=$('textInput').value;checks.words=$('words').textContent;
  tool('password');$('generate').click();checks.password=$('passwordOutput').value.length;
  tool('convert');change('category','temperature');input('from','°F');input('to','°C');input('value','32');checks.converted=$('converted').textContent;
- tool('contrast');input('foreground','#000000');input('background','#ffffff');checks.ratio=$('ratio').textContent;
+ tool('contrast');input('foreground','#000000');input('contrastBackground','#ffffff');checks.ratio=$('ratio').textContent;
  tool('qr');input('qrInput','https://example.com/こんにちは?x=🌍');$('qrGenerate').click();const qr=$('qrCanvas'),raw=qr.getContext('2d').getImageData(0,0,qr.width,qr.height).data;let str='';for(let i=0;i<raw.length;i+=8192)str+=String.fromCharCode(...raw.subarray(i,i+8192));checks.qr={w:qr.width,h:qr.height,b64:btoa(str),download:!$('qrDownload').disabled};
  tool('dates');input('dateStart','2024-02-28');input('dateEnd','2024-03-01');checks.date=$('dateResult').textContent;
  tool('timer');input('minutes','0');input('seconds','1');$('timerStart').click();await new Promise(r=>setTimeout(r,1150));checks.countdown=$('clock').textContent;change('timerMode','stopwatch');$('timerStart').click();await new Promise(r=>setTimeout(r,1150));$('timerPause').click();checks.stopwatch=$('clock').textContent;$('timerReset').click();checks.reset=$('clock').textContent;

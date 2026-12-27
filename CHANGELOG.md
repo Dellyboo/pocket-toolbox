@@ -2,6 +2,12 @@
 
 Notable user-facing changes are listed here.
 
+## Unreleased — discoverable tool pages
+
+- Give each of the 20 working tool panels a permanent descriptive URL, its own title and meta description, an accurate usage guide, and a self-referencing canonical URL.
+- Link every tool using static HTML and add an XML sitemap for the 21 public pages. Existing homepage and fragment links remain supported.
+- Preserve automatic language selection and private local processing; English usage guides appear only in the English interface. Fix a duplicated HTML ID between color contrast and background removal.
+
 ## 1.2.0 — 2026-12-27
 
 - Group the existing utilities and new capabilities into 12 compact landing-page categories with 20 directly shareable panels. All earlier tool links remain valid.

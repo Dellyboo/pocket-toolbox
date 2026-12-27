@@ -21,7 +21,7 @@
 | [Date and timer](https://dellyboo.github.io/pocket-toolbox/#dates) | Date difference, countdown, stopwatch. |
 | [Quick calculators](https://dellyboo.github.io/pocket-toolbox/#percent) | Percentage calculations and equal bill splitting. |
 
-All existing tool fragments remain valid, and none of them include the user's input. Related tools share a compact landing-page card and have a clear secondary mode selector.
+All existing tool fragments remain valid, and none of them include the user's input. Related tools share a compact landing-page card and have a clear secondary mode selector. Each panel also has a permanent working URL in the [tool directory](https://dellyboo.github.io/pocket-toolbox/#directory-title), with an individual title, description and self-canonical URL. The [sitemap](https://dellyboo.github.io/pocket-toolbox/sitemap.xml) lists all 21 public pages. Rebuild generated pages with `node scripts/build-tool-pages.cjs` after editing the shared homepage or the tool catalog. No tracking code or new backend is required.
 
 ## Privacy and network use
 

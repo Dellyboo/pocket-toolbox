@@ -74,3 +74,14 @@ html[lang=ja] .hero h1,[lang=hi] .hero h1,[lang=ar] .hero h1{letter-spacing:0;li
 .panel h2{font-size:clamp(1.4rem,5.2vw,1.75rem)}
 .tool-nav button>span{font-variant-emoji:text}
 @media(max-width:360px){.tool-nav button{font-size:.81rem}.tool-nav button>span{font-size:1.05rem}}
+
+/* Crawlable, shareable pages show one actual tool immediately. */
+.tool-directory,.tool-guide{margin:28px 0 8px;padding:18px 0;border-top:1px solid var(--line);min-width:0;overflow-wrap:anywhere}
+.tool-directory h2,.tool-guide h2{margin:0 0 12px;font-size:1.35rem}
+.tool-directory ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px 16px;list-style:none;padding:0;margin:0}
+.tool-directory a{display:flex;min-height:44px;align-items:center;color:var(--accent);font-weight:650;text-underline-offset:3px}
+.tool-guide h3{font-size:1.03rem;margin:14px 0 0}
+.tool-guide p{color:var(--muted);margin:6px 0}
+[data-entry-tool] .tool-nav,[data-entry-tool] #toolModes,[data-entry-tool] .sectionhead{display:none!important}
+[data-entry-tool] .direct-hero{padding:8px 0 16px}
+[data-entry-tool] .direct-hero .all-tools-link{flex:0 0 100%;margin:0;min-height:44px}
